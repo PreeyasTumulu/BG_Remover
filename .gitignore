@@ -1,0 +1,15 @@
+smartbg_env/
+backend/smartbg_env/
+backend/models/
+backend/outputs/
+
+frontend/node_modules/
+frontend/dist/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.DS_Store
+Thumbs.db
